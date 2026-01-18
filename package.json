@@ -1,0 +1,17 @@
+{
+  "name": "spongebob-gangster",
+  "version": "1.0.0",
+  "description": "spongebob gangster",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "rnjohn",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}
